@@ -29,7 +29,7 @@ client/main.py       client entry point
 ```
 
 ## Run
-Requires Python 3.8+ (no extra packages).
+Requires Python 3.8+ and customtkinter. Install it with `pip install customtkinter`.
 
 ```bash
 # 1) on the server machine
